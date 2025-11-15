@@ -1,0 +1,61 @@
+body {
+    background: linear-gradient(135deg, #1b1b1b, #333);
+    color: white;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    padding: 40px;
+}
+
+.title {
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-shadow: 0px 0px 15px #00eaff;
+}
+
+.game-box {
+    width: 80%;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 20px 0;
+}
+
+.choice {
+    width: 120px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 15px;
+    transition: 0.3s;
+    background: rgba(255,255,255,0.1);
+}
+
+.choice img {
+    width: 80px;
+}
+
+.choice:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 20px #00eaff;
+    background: rgba(0, 255, 255, 0.1);
+}
+
+.result-box {
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+#winner {
+    margin-top: 15px;
+    font-size: 28px;
+    color: #00eaff;
+    text-shadow: 0 0 10px #00eaff;
+}
